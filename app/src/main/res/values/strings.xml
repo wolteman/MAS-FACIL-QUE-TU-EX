@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Cambio VE</string>
+    <string name="app_subtitle">Tasas en Venezuela</string>
+    <string name="amount_label_ves">Monto en Bolívares (Bs.)</string>
+    <string name="amount_label_usd">Monto en Dólares ($)</string>
+    <string name="swap_direction_cd">Cambiar dirección de conversión</string>
+    <string name="refresh_rates_cd">Actualizar tasas en vivo</string>
+    <string name="edit_rates_cd">Ajustar tasas manualmente</string>
+    <string name="paste_amount">Pegar</string>
+    <string name="clear_amount">Limpiar</string>
+    <string name="backspace_cd">Borrar último dígito</string>
+    <string name="copy_result_cd">Copiar resultado</string>
+    <string name="copied_snackbar">Copiado: %1$s</string>
+    <string name="invalid_paste_snackbar">No se encontró un monto válido en el portapapeles</string>
+    <string name="rates_updated_snackbar">Tasas actualizadas correctamente</string>
+    <string name="rates_offline_notice">Sin conexión: usando últimas tasas guardadas</string>
+    <string name="rates_partial_notice">Algunas tasas están en modo respaldo o manual</string>
+    <string name="rate_bcv_name">BCV Oficial</string>
+    <string name="rate_bcv_subtitle">Banco Central de Venezuela</string>
+    <string name="rate_binance_name">Binance P2P</string>
+    <string name="rate_binance_subtitle">USDT Mercado P2P</string>
+    <string name="rate_euro_name">Euro BCV</string>
+    <string name="rate_euro_subtitle">Tasa oficial EUR</string>
+    <string name="rate_average_name">Promedio Total</string>
+    <string name="rate_average_subtitle_three">Promedio (BCV + Binance + Euro)</string>
+    <string name="rate_average_subtitle_two">Promedio (BCV + Binance)</string>
+    <string name="badge_live">En vivo</string>
+    <string name="badge_manual">Manual</string>
+    <string name="badge_cached">Guardada</string>
+    <string name="badge_fallback">Paralelo ref.</string>
+    <string name="sheet_title_rates">Configurar y ajustar tasas</string>
+    <string name="sheet_desc_rates">Edita cualquier tasa manualmente si necesitas un valor personalizado o incluye/excluye el Euro del Promedio Total.</string>
+    <string name="sheet_include_euro_label">Incluir Euro en el Promedio Total</string>
+    <string name="sheet_include_euro_desc">Calcula el promedio entre BCV, Binance y Euro; desactívalo para promediar solo BCV y Binance.</string>
+    <string name="sheet_save_button">Guardar ajustes</string>
+    <string name="sheet_reset_live_button">Restaurar en vivo</string>
+    <string name="rate_per_unit">1 %1$s = %2$s Bs.</string>
+    <string name="loading_rates">Consultando tasas…</string>
+    <string name="last_updated_prefix">Actualizado: %1$s</string>
+    <string name="no_rates_yet">Toca actualizar para obtener las tasas del día</string>
+</resources>

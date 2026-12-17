@@ -1,0 +1,6 @@
+{
+  "name": "Cambio VE",
+  "description": "Calculadora de tasas de cambio en Venezuela con valores en vivo de BCV, Binance, Euro y Promedio Total.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
